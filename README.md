@@ -70,17 +70,16 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-TypeScript               4 hrs 3 mins        ████████████████░░░░░░░░░   65.54 % 
-JSON                     46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-JavaScript               44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
-Other                    24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
-Bash                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
+TypeScript               45 mins             ██████████░░░░░░░░░░░░░░░   40.20 % 
+JSON                     37 mins             ████████░░░░░░░░░░░░░░░░░   33.25 % 
+Other                    24 mins             █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+JavaScript               5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 10 mins       █████████████████████████   100.00 % 
+VS Code                  1 hr 53 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    6 hrs 10 mins       █████████████████████████   100.00 % 
+Linux                    1 hr 53 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
