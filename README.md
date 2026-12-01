@@ -37,7 +37,7 @@
 <h2>:bar_chart: My activity</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C150%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C153%20hrs%205%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%202%20mins-blue?style=flat)
 
@@ -49,14 +49,14 @@
 🌞 Morning                3469 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
 🌆 Daytime                24663 commits       █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
 🌃 Evening                42941 commits       ████████░░░░░░░░░░░░░░░░░   33.91 % 
-🌙 Night                  55544 commits       ███████████░░░░░░░░░░░░░░   43.87 % 
+🌙 Night                  55554 commits       ███████████░░░░░░░░░░░░░░   43.87 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   13764 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+Monday                   13774 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
 Tuesday                  17819 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
-Wednesday                13682 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
+Wednesday                13682 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
 Thursday                 14663 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
 Friday                   19096 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
 Saturday                 21207 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
@@ -70,16 +70,17 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-Vue                      45 mins             ██████████████████░░░░░░░   73.47 % 
-JSON                     15 mins             ██████░░░░░░░░░░░░░░░░░░░   24.80 % 
-TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
+Vue                      2 hrs 58 mins       ███████████████████████░░   92.70 % 
+JSON                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
+CSS                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-VS Code                  1 hr 2 mins         █████████████████████████   100.00 % 
+VS Code                  3 hrs 12 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 2 mins         █████████████████████████   100.00 % 
+Linux                    3 hrs 12 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
