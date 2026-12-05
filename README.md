@@ -37,7 +37,7 @@
 <h2>:bar_chart: My activity</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C158%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C161%20hrs%2018%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%202%20mins-blue?style=flat)
 
@@ -70,17 +70,17 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-Vue                      7 hrs 26 mins       ████████████████████░░░░░   81.99 % 
-TypeScript               1 hr 17 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-JSON                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
-CSS                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
-Bash                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Vue                      9 hrs 9 mins        ████████████████████░░░░░   81.43 % 
+TypeScript               1 hr 49 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.16 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+CSS                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 4 mins        █████████████████████████   100.00 % 
+VS Code                  11 hrs 15 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    9 hrs 4 mins        █████████████████████████   100.00 % 
+Linux                    11 hrs 15 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
