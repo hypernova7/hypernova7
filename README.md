@@ -70,8 +70,8 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-Vue                      10 hrs 30 mins      █████████████████████░░░░   82.61 % 
-TypeScript               1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
+Vue                      10 hrs 30 mins      █████████████████████░░░░   82.62 % 
+TypeScript               1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
 Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
 JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
 CSS                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
