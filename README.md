@@ -37,9 +37,9 @@
 <h2>:bar_chart: My activity</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C162%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C164%20hrs%2020%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%202%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%207%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.44%20million%20lines%20of%20code-blue?style=flat)
 
@@ -70,23 +70,41 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-Vue                      10 hrs 30 mins      █████████████████████░░░░   82.62 % 
-TypeScript               1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
-Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
-JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
-CSS                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+Vue                      11 hrs 18 mins      █████████████████████░░░░   83.18 % 
+TypeScript               1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.27 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Other                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 43 mins      █████████████████████████   100.00 % 
+VS Code                  13 hrs 31 mins      █████████████████████████   99.40 % 
+Copilot                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
+Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 Operating System: 
-Linux                    12 hrs 43 mins      █████████████████████████   100.00 % 
+Linux                    13 hrs 36 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 4 mins (0.6%)
+
+✍️ 0 lines written by AI, 465 lines written by hand (0.0% AI-written)
+
+🔤 113,088 Input Tokens, 552 Output Tokens
+
+💵 $0.02 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 4 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 264 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
