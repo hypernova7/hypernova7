@@ -70,27 +70,27 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-Vue                      11 hrs 18 mins      █████████████████████░░░░   83.18 % 
-TypeScript               1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.27 % 
-Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
-JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
-Other                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+Vue                      9 hrs 6 mins        ████████████████████░░░░░   80.33 % 
+TypeScript               1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
+JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+Other                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 
 🔥 Editors: 
-VS Code                  13 hrs 31 mins      █████████████████████████   99.40 % 
-Copilot                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
-Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+VS Code                  11 hrs 15 mins      █████████████████████████   99.28 % 
+Copilot                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Linux                    13 hrs 36 mins      █████████████████████████   100.00 % 
+Linux                    11 hrs 20 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 mins (0.6%)
+⏱ AI Coding Time: 4 mins (0.72%)
 
-✍️ 0 lines written by AI, 465 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 408 lines written by hand (0.0% AI-written)
 
 🔤 113,088 Input Tokens, 552 Output Tokens
 
