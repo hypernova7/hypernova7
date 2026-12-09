@@ -37,7 +37,7 @@
 <h2>:bar_chart: My activity</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C164%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C169%20hrs%205%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%207%20mins-blue?style=flat)
 
@@ -70,27 +70,27 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-Vue                      9 hrs 6 mins        ████████████████████░░░░░   80.33 % 
-TypeScript               1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
-Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
-JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
-Other                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Vue                      8 hrs 2 mins        ███████████████░░░░░░░░░░   60.55 % 
+TypeScript               3 hrs 53 mins       ███████░░░░░░░░░░░░░░░░░░   29.27 % 
+CSS                      1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+JSON                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 15 mins      █████████████████████████   99.28 % 
-Copilot                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
-Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+VS Code                  13 hrs 11 mins      █████████████████████████   99.39 % 
+Copilot                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
+Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 Operating System: 
-Linux                    11 hrs 20 mins      █████████████████████████   100.00 % 
+Linux                    13 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 mins (0.72%)
+⏱ AI Coding Time: 4 mins (0.61%)
 
-✍️ 0 lines written by AI, 408 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 585 lines written by hand (0.0% AI-written)
 
 🔤 113,088 Input Tokens, 552 Output Tokens
 
