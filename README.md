@@ -41,7 +41,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%2023%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.44%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.43%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -49,15 +49,15 @@
 🌞 Morning                3469 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
 🌆 Daytime                24663 commits       █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
 🌃 Evening                42941 commits       ████████░░░░░░░░░░░░░░░░░   33.91 % 
-🌙 Night                  55554 commits       ███████████░░░░░░░░░░░░░░   43.87 % 
+🌙 Night                  55553 commits       ███████████░░░░░░░░░░░░░░   43.87 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
 Monday                   13774 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
 Tuesday                  17819 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
-Wednesday                13682 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
-Thursday                 14663 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
+Wednesday                13682 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
+Thursday                 14662 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
 Friday                   19096 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
 Saturday                 21207 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
 Sunday                   26386 commits       █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
