@@ -37,7 +37,7 @@
 <h2>:bar_chart: My activity</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C183%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C188%20hrs%2038%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%2026%20mins-blue?style=flat)
 
@@ -70,26 +70,26 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-Vue                      5 hrs 4 mins        ██████████░░░░░░░░░░░░░░░   39.09 % 
-TypeScript               3 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   28.79 % 
-HTML                     2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   15.43 % 
-CSS                      58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
-KDL                      32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
+TypeScript               7 hrs 32 mins       ███████████░░░░░░░░░░░░░░   42.09 % 
+Vue                      5 hrs 21 mins       ███████░░░░░░░░░░░░░░░░░░   29.91 % 
+CSS                      2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+HTML                     1 hr 41 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.48 % 
+KDL                      34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 57 mins      █████████████████████████   99.88 % 
-Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+VS Code                  17 hrs 54 mins      █████████████████████████   99.92 % 
+Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Linux                    12 hrs 58 mins      █████████████████████████   100.00 % 
+Linux                    17 hrs 55 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 mins (2.43%)
+⏱ AI Coding Time: 18 mins (1.76%)
 
-✍️ 0 lines written by AI, 1,213 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,229 lines written by hand (0.0% AI-written)
 
 🔤 311,776 Input Tokens, 1,585 Output Tokens
 
