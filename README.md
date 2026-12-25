@@ -37,9 +37,9 @@
 <h2>:bar_chart: My activity</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C192%20hrs%209%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C196%20hrs%2019%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%2026%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%2037%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.44%20million%20lines%20of%20code-blue?style=flat)
 
@@ -70,40 +70,41 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-TypeScript               5 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   32.24 % 
-Vue                      5 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   29.42 % 
-CSS                      4 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   23.97 % 
-KDL                      1 hr 21 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
-JSON                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+TypeScript               6 hrs 36 mins       ████████░░░░░░░░░░░░░░░░░   31.34 % 
+Vue                      6 hrs 26 mins       ████████░░░░░░░░░░░░░░░░░   30.56 % 
+CSS                      4 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
+KDL                      1 hr 41 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+JSON                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
 
 🔥 Editors: 
-VS Code                  17 hrs 5 mins       █████████████████████████   99.99 % 
-Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+VS Code                  20 hrs 43 mins      █████████████████████████   98.27 % 
+Sublime Text             14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
 
 💻 Operating System: 
-Linux                    17 hrs 5 mins       █████████████████████████   100.00 % 
+Linux                    21 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 mins (0.35%)
+⏱ AI Coding Time: 14 mins (1.13%)
 
-✍️ 0 lines written by AI, 813 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,641 lines written by hand (0.0% AI-written)
 
-🔤 196,129 Input Tokens, 529 Output Tokens
+🔤 299,768 Input Tokens, 1,128 Output Tokens
 
-💵 $1.30 Estimated AI Cost This Week
+💵 $1.44 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 1 AI Prompts
+🧠 2 AI Sessions, 3 AI Prompts
 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 114 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📝 Concise Prompter — average 249 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
