@@ -43,6 +43,71 @@
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.44%20million%20lines%20of%20code-blue?style=flat)
 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                3469 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
+🌆 Daytime                24663 commits       █████░░░░░░░░░░░░░░░░░░░░   19.47 % 
+🌃 Evening                42970 commits       ████████░░░░░░░░░░░░░░░░░   33.93 % 
+🌙 Night                  55555 commits       ███████████░░░░░░░░░░░░░░   43.86 % 
+```
+📅 **I'm Most Productive on Sunday** 
+
+```text
+Monday                   13774 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+Tuesday                  17848 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+Wednesday                13683 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
+Thursday                 14663 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
+Friday                   19096 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
+Saturday                 21207 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+Sunday                   26386 commits       █████░░░░░░░░░░░░░░░░░░░░   20.83 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: America/Mexico_City
+
+💬 Programming Languages: 
+TypeScript               20 hrs 3 mins       █████████████░░░░░░░░░░░░   51.43 % 
+Vue                      12 hrs 35 mins      ████████░░░░░░░░░░░░░░░░░   32.27 % 
+CSS                      1 hr 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
+Prisma                   1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
+TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+
+🔥 Editors: 
+VS Code                  38 hrs 18 mins      █████████████████████████   98.24 % 
+Sublime Text             33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+
+💻 Operating System: 
+Linux                    39 hrs              █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 10 mins (0.46%)
+
+✍️ 0 lines written by AI, 2,764 lines written by hand (0.0% AI-written)
+
+🔤 103,639 Input Tokens, 599 Output Tokens
+
+💵 $0.14 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 2 AI Prompts
+
+Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 317 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+```
+
 **I Mostly Code in JavaScript** 
 
 ```text
