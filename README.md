@@ -37,30 +37,30 @@
 <h2>:bar_chart: My activity</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C240%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C246%20hrs%2041%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%2037%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.44%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.35%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                3469 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
-🌆 Daytime                24684 commits       █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
-🌃 Evening                42977 commits       ████████░░░░░░░░░░░░░░░░░   33.92 % 
-🌙 Night                  55555 commits       ███████████░░░░░░░░░░░░░░   43.85 % 
+🌆 Daytime                24678 commits       █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
+🌃 Evening                42975 commits       ████████░░░░░░░░░░░░░░░░░   33.93 % 
+🌙 Night                  55549 commits       ███████████░░░░░░░░░░░░░░   43.85 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   13774 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
-Tuesday                  17869 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-Wednesday                13683 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
-Thursday                 14670 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
-Friday                   19096 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
-Saturday                 21207 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
-Sunday                   26386 commits       █████░░░░░░░░░░░░░░░░░░░░   20.83 % 
+Monday                   13772 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+Tuesday                  17867 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Wednesday                13676 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
+Thursday                 14668 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
+Friday                   19098 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
+Saturday                 21205 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+Sunday                   26385 commits       █████░░░░░░░░░░░░░░░░░░░░   20.83 % 
 ```
 
 
@@ -70,18 +70,18 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-TypeScript               25 hrs 21 mins      ██████████████░░░░░░░░░░░   57.31 % 
-Vue                      15 hrs 28 mins      █████████░░░░░░░░░░░░░░░░   34.96 % 
-Prisma                   1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
-SQL                      30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
-GLSL                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+TypeScript               24 hrs 29 mins      ██████████████░░░░░░░░░░░   56.73 % 
+Vue                      15 hrs              █████████░░░░░░░░░░░░░░░░   34.78 % 
+Prisma                   1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 % 
+GLSL                     34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+SQL                      30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
 
 🔥 Editors: 
-VS Code                  43 hrs 27 mins      █████████████████████████   98.23 % 
-Sublime Text             47 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+VS Code                  42 hrs 17 mins      ████████████████████████░   97.98 % 
+Sublime Text             52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
 
 💻 Operating System: 
-Linux                    44 hrs 15 mins      █████████████████████████   100.00 % 
+Linux                    43 hrs 9 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
