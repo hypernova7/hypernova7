@@ -37,7 +37,7 @@
 <h2>:bar_chart: My activity</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C233%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C240%20hrs%2034%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%2037%20mins-blue?style=flat)
 
@@ -70,42 +70,24 @@ Sunday                   26386 commits       █████░░░░░░�
 🕑︎ Time Zone: America/Mexico_City
 
 💬 Programming Languages: 
-TypeScript               22 hrs 26 mins      ██████████████░░░░░░░░░░░   54.45 % 
-Vue                      13 hrs 59 mins      ████████░░░░░░░░░░░░░░░░░   33.93 % 
-Prisma                   1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
-TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
-Rust                     33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
+TypeScript               25 hrs 21 mins      ██████████████░░░░░░░░░░░   57.31 % 
+Vue                      15 hrs 28 mins      █████████░░░░░░░░░░░░░░░░   34.96 % 
+Prisma                   1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
+SQL                      30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
+GLSL                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
 
 🔥 Editors: 
-VS Code                  40 hrs 32 mins      █████████████████████████   98.34 % 
-Sublime Text             33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
-Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+VS Code                  43 hrs 27 mins      █████████████████████████   98.23 % 
+Sublime Text             47 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 
 💻 Operating System: 
-Linux                    41 hrs 13 mins      █████████████████████████   100.00 % 
+Linux                    44 hrs 15 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 mins (0.43%)
-
-✍️ 0 lines written by AI, 2,924 lines written by hand (0.0% AI-written)
-
-🔤 103,639 Input Tokens, 599 Output Tokens
-
-💵 $0.14 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 2 AI Prompts
-
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 317 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
